@@ -1,0 +1,249 @@
+
+<!DOCTYPE html>
+<html lang="da">
+<head>
+    <meta charset="UTF-8">
+    
+    <title>Eksamen</title>
+    <link rel="stylesheet" href="hjemmeside.css">
+    <script src="hjemmesid.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <img src="Untitled-1.png" id="img2" alt="logo">
+
+        <nav>
+            <ul>
+                <li><a href="index.html" class="menu">Hjem</a></li>
+                <li><a href="ommig.html" class="menu">Om mig</a></li>
+                <li><a href="projekter.html" class="menu">Projekter</a></li>
+                <li><a href="kontakt.html" class="menu">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1 id="projektside">Mine projekter</h1>
+
+        <h2 id="andenoverskrift">
+            Her er nogle af de forskellige projekter <br>
+            jeg har lavet gennem uddannelsen og i fritiden.
+        </h2>
+
+        <div class="projekt">
+
+            <!-- Produktbilleder -->
+            <div class="produktbilleder">
+                <div id="opsat">
+                    <img src="IMG_4869.png" alt="koala" width="110" height="150">
+                    <button id="produkt">Se mere her</button>
+                </div>
+
+                <h3>Produktbilleder</h3>
+            </div>
+
+            <div id="produktmodal" class="modal">
+                <div class="content">
+                    <span class="close">&times;</span>
+
+                    <div>Produkt photos</div>
+
+                    <img src="IMG_4869.png" alt="koala" width="150" height="200">
+                    <img src="IMG_4871.png" alt="pinsvin" width="150" height="200">
+
+                    <div>Om projektet</div>
+
+                    <p>
+                        Her i dette projekt har jeg haft fokus på fotos
+                        og design. Både med lys og kamera, som jeg har
+                        arbejdet med på skolen.
+
+                        På den måde har jeg kunnet lave et mere
+                        stemningsfuldt og naturligt look på træfigurerne
+                        ved hjælp af billedredigering.
+
+                        Det viser mine kompetencer inden for
+                        <b>billedredigering, visuelt udtryk og styling.</b>
+                    </p>
+                </div>
+            </div>
+
+            <!-- Video -->
+            <div class="animate">
+              <img src="dante.png" alt="dante" height="150" width="200">
+                <button id="lukop">Se mere her</button>
+                <h3>Animations video</h3>
+
+                <div id="videomodal" class="modal">
+                    <div class="content">
+                        <span class="luk">&times;</span>
+
+                        <div>Produkt photos</div>
+
+                        <video width="200" controls>
+                            <source src="http://proces.sdesigns.dk/video/dante-1.mp4" type="video/mp4">
+                        </video>
+
+                        <div>Om projektet</div>
+
+                        <p>
+                            I dette projekt har mit fokus været at udforske
+                            med animation. Derfor har jeg valgt et gammelt
+                            billede, baseret ud fra en af mine yndlingsbøger.
+
+                            Lydene er lavet hjemme, og det er et kamera,
+                            jeg har som har hjulpet.
+
+                            Det viser mine kompetencer inden for
+                            <b>videoredigering og storytelling.</b>
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Outfit generator -->
+            <div class="outfit">
+                <img src="outfit.png" alt="trøje" height="150" width="200">
+                <button id="aaben">Se mere her</button>
+                <h3>Outfits genrator</h3>
+
+                <div id="uxmodal" class="modal">
+                    <div class="content">
+                        <span class="lukke">&times;</span>
+
+                        <div>Outfit generator</div>
+
+                        <iframe src="outfit/outfit.html"></iframe>
+
+                        <div>Om projektet</div>
+
+                        <p>
+                            Jeg blev inspireret til dette projekt, da mange
+                            spurgte mig om hjælp til outfit.
+
+                            Her har jeg fokuseret på funktionalitet,
+                            og at det virker.
+
+                            Hvilket nok vil sige, at der har været lidt
+                            lacking på UI.
+
+                            Men produktet viser mine kompetencer
+                            <b>inden for kode og funktionalitet.</b>
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Illustration -->
+            <div class="illo">
+                <img src="blomst.png" alt="blomst" width="100" height="150">
+                <button id="ila">Se mere her</button>
+               <h3>Illustration</h3>
+                <div id="ilamodal" class="modal">
+                    <div class="content">
+                        <span class="lukkes">&times;</span>
+
+                        <div>Illustration</div>
+
+                        <img src="blomst.png" alt="blomst" width="150" height="200">
+
+                        <div>Om projektet</div>
+
+                        <p>
+                            Her i dette projekt har jeg haft fokus på
+                            illustration og design. Både med pentool
+                            og farver i fokus. Det er lavet som en julegave.
+
+                            Her har jeg haft lidt fokus på farveteori,
+                            da det er et grafisk design.
+
+                            Men også udtrykket, som er i grafiske produkter.
+                            Det er lavet i CMYK-farver, da den er til print.
+
+                            Det viser mine kompetencer inden for
+                            <b>farveteori og stilarter.</b>
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- emoji projektkort -->
+            <div class="emoji">
+               <img src="emoji1.png" alt="hatemoji" width="100" height="100">
+                <button id="emo">Se mere her</button>
+               <h3>Emoji</h3>
+                <div id="emojimodal" class="modal">
+                    <div class="content">
+                        <span class="emojiluk">&times;</span>
+
+                        <div>Hjemmelavet Emoji</div>
+
+                        <img src="emoji1.png" alt="hatemoji" width="150" height="150">
+                        <img src="emoji2.png" alt="skøremoji" width="150" height="150">
+                        <img src="emoji3.png" alt="grædeemoji" width="150" height="150">
+
+                        <div>Om projektet</div>
+
+                        <p>
+                            Her har jeg haft fokus på at lave nogle emojis, 
+                            som beskriver hvordan eksamens perdioden føles.
+                            men også med design og skitsering, ud fra hvordan de gmale emojis så ud.
+
+                            Men genralt har det været fokus på det grafiske design, samt lidt sjov.
+
+                            Det viser mine kompetencer inden for
+                            <b> kommunikation, grafisk design og ux/ui fårståelse </b>
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="web">
+               <img src="reklame.png" alt="reklame" width="300" height="70">
+                <button id="webreklame">Se mere her</button>
+               <h3>Web reklame</h3>
+                <div id="webmodal" class="modal">
+                    <div class="content">
+                        <span class="webluk">&times;</span>
+
+                        <div>webreklame for fiktiv tøj brand</div>
+
+                        <img src="reklame.png" alt="reklame" width="450" height="80">
+                      
+
+                        <div>Om projektet</div>
+
+                        <p>
+                            her har jeg lavet et fiktivt modefirma, til mans fashion.
+                            med fokus på hvordan mænd ser faver, men også på typografi.
+                            hvor fokuset har været et stilrent design, til et klassisk firma som en designer.
+
+                            Men genralt har det været fokus på det grafiske design, og fårståelse af mænd.
+
+
+                            Det viser mine kompetencer inden for
+                           <b> visuel kommunikation, grafisk design og branding.</b>
+                        </p>
+                    </div>
+                </div>
+            </div>
+            
+
+        </div>
+    </main>
+
+    <footer>
+        <div class="media">
+            <div class="stack">
+                <img src="LI-In-Bug.png" id="img3" alt="linkedin">
+                <img src="Instagram_Glyph_Gradient.png" id="img4" alt="ig">
+            </div>
+        </div>
+
+        <div id="navn">
+            copyright © 2026 Sara Lauridsen
+        </div>
+    </footer>
+
+</body>
+</html>

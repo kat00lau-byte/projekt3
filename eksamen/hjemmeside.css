@@ -1,0 +1,1353 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+header {
+ background-color: rgb(253,248,243);
+    justify-content: space-between;
+    height: 100px;
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+
+}
+
+#img2 {
+    width: 100px;
+    height: 59px;
+}
+
+
+
+nav {
+    background-color: rgb(253,248,243);
+    height: 100%;
+   
+    
+}
+
+li {
+    background-color: rgb(253,248,243);
+    list-style: none;
+   height: 100%;
+  
+}
+
+ul {
+    display: flex;
+    flex-direction: row;
+    height: 100%;
+}
+
+.menu:hover {
+    background-color: rgb(248, 237, 210);
+    color: rgb(117, 99, 99);
+
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    height: 100%;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+body {
+ background-color:rgb(217,228,240);
+  font-family: "Courier New", Courier, monospace;
+  color: rgb(18, 23, 62);
+}
+
+main {
+      width: 100%;
+    max-width: 1300px;
+    margin: 0 auto;
+
+}
+
+/* til forsiden/hjem */
+
+#hjem-top {
+    display: flex;
+    gap: 20px;
+    flex-direction: row;
+    justify-content: center;
+}
+
+#text  {
+    display: flex;
+    flex-direction: column;
+
+}
+
+#videofrkvens {
+     box-shadow: 0 4px 20px rgb(160, 183, 239);
+    width: 600px;
+    height: 800px;
+}
+
+#sara {
+    backdrop-filter:blur(15px) ;
+        background-color:rgb(182,199,240); 
+    border-radius: 2px;
+
+    box-shadow: 0 4px 20px rgb(160, 183, 239);
+
+    height: 500px;
+    width: 500px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    position: relative;
+    
+}
+
+#mig {
+    position: relative;
+    z-index: 2;
+    margin-top: 50px;
+    height: 375px;
+    width: 300px;
+    margin-bottom: 10px;
+    right: 15px;
+    box-shadow: 0 4px 20px rgb(124, 153, 225);
+    clip-path: ellipse(40% 50%);
+}
+
+#mitnavn {
+    
+    display: inline;
+}
+
+#udannelse {
+    
+    display: inline;
+}
+
+#forsidevideo {
+    opacity: 0.7;
+    
+   
+    
+}
+
+#veg {
+    margin-top: 50px;
+    margin-bottom: 20px;
+    font-size: 34px;
+}
+
+#links {
+    display: flex;
+    flex-direction: row;
+    height: 200px;
+    gap: 250px;
+    justify-content: center;
+    margin-top: 70px;
+}
+
+.fade {
+    position: relative;
+
+}
+
+.billedmenu {
+     opacity: 1;
+  display: block;
+  transition: .5s ease;
+  backface-visibility: hidden;
+}
+
+.midten {
+     transition: .5s ease;
+  opacity: 0;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.fade:hover .billedmenu {
+ opacity: 0.3;
+}
+
+.fade:hover .midten {
+    opacity: 1;
+}
+
+.knap {
+    background-color:rgb(182,199,240);
+  color: white;
+  font-size: 16px;
+  padding: 16px 32px;
+}
+
+/* TABLET */
+@media screen and (max-width: 1024px) {
+
+    header {
+        width: 100%;
+    }
+
+    main {
+        width: 100%;
+    }
+
+    #hjem-top {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #sara {
+        width: 80%;
+        max-width: 500px;
+    }
+
+    #links {
+        gap: 50px;
+        flex-wrap: wrap;
+        height: auto;
+    }
+
+    #veg {
+        text-align: center;
+        font-size: 28px;
+    }
+
+    footer {
+        width: 100%;
+    }
+}
+
+
+/* MOBIL */
+@media screen and (max-width: 600px) {
+
+    header {
+        width: 100%;
+        height: auto;
+        flex-direction: column;
+        padding: 10px 0;
+    }
+
+    #img2 {
+        width: 80px;
+        height: auto;
+    }
+
+    nav {
+        width: 100%;
+    }
+
+    ul {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .menu {
+        padding: 12px 10px;
+        font-size: 12px;
+    }
+
+    main {
+        width: 100%;
+    }
+
+    #hjem-top {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    #forsidevideo {
+        display: none;
+    }
+
+    #sara {
+        width: 85%;
+        height: auto;
+        box-sizing: border-box;
+    }
+
+    #mig {
+        width: 220px;
+        height: 280px;
+        margin-top: 20px;
+        right: 0;
+    }
+
+    #mitnavn {
+        font-size: 20px;
+        text-align: center;
+    }
+
+    #udannelse {
+        font-size: 13px;
+        text-align: center;
+    }
+
+    #veg {
+        font-size: 18px;
+        text-align: center;
+        margin-top: 35px;
+    }
+
+    #links {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+        height: auto;
+        margin-top: 30px;
+        margin-bottom: 40px;
+    }
+
+    .billedmenu {
+        width: 250px;
+        height: 170px;
+        object-fit: cover;
+    }
+
+    .midten {
+        opacity: 1;
+    }
+
+    footer {
+        width: 100%;
+    }
+}
+
+/* til om mig side */
+
+#overskrift {
+    display: flex;
+    justify-content: center;
+    padding-bottom: 40px;
+    padding-top: 20px;
+}
+
+#top-ommig-side {
+    display: flex;
+    flex-direction: column;
+  
+}
+
+#tekst-og-billed {
+    display: flex;
+    gap: 200px;
+    align-items: center;
+}
+
+
+#tekstbox {
+width: fit-content;
+height: fit-content;
+ background-color:rgb(182,199,240); 
+ padding: 20px;
+ margin-left: 10px;
+ margin-bottom: 20px;
+  box-shadow: 0 4px 20px rgb(124, 153, 225);
+}
+
+p {
+    max-width: 65ch;
+}
+
+/* TABLET */
+@media screen and (max-width: 1024px) {
+
+    #overskrift {
+        font-size: 30px;
+        text-align: center;
+        padding: 20px 10px 30px;
+    }
+
+    #top-ommig-side {
+        flex-direction: column;
+        gap: 30px;
+        align-items: center;
+        padding: 0 20px;
+    }
+
+    #tekstbox {
+        width: 85%;
+        box-sizing: border-box;
+        margin: 0;
+    }
+
+    p {
+        max-width: 100%;
+    }
+
+    #billedafmig {
+        width: 70%;
+        max-width: 500px;
+        height: auto;
+    }
+}
+
+
+/* MOBIL */
+@media screen and (max-width: 600px) {
+
+    #overskrift {
+        font-size: 22px;
+        padding: 20px 10px 25px;
+    }
+
+    #top-ommig-side {
+        flex-direction: column;
+        gap: 20px;
+        align-items: center;
+        padding: 0 10px;
+    }
+
+    #tekstbox {
+        width: 100%;
+        height: auto;
+        padding: 15px;
+        margin: 0;
+        box-sizing: border-box;
+    }
+
+    p {
+        max-width: 100%;
+        font-size: 13px;
+        line-height: 1.6;
+    }
+
+    #billedafmig {
+        width: 100%;
+        max-width: 350px;
+        height: auto;
+        object-fit: cover;
+    }
+
+}
+
+/* til projekt side */
+
+#projektside {
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+}
+
+#andenoverskrift {
+   display: flex;
+    justify-content: center;  
+}
+
+
+
+.projekt {
+    display: grid;
+    grid-template-columns: repeat(3, max-content);
+    gap: 20px;
+  margin: 80px auto;
+  padding-top: 50px;
+  padding-bottom: 50px;
+  overflow: visible;
+  margin-left: 20px;
+  
+}
+
+
+
+
+
+
+.produktbilleder {
+
+  width: 400px;
+  height: 300px;
+
+  background: rgb(182,199,240);
+  color: rgb(18, 23, 62);
+  font-size:  17px;;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgb(124, 153, 225);
+  
+   
+}
+
+
+#produktmodal {
+     display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.7);
+  overflow: auto;
+
+}
+
+#opsat {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+   
+    
+}
+
+#produkt  {
+    box-shadow:0 4px 20px rgb(124, 153, 225);
+    background-color: rgb(253,248,243) ;
+    border: solid  rgb(182,199,240);; 
+    margin-top: 20px; 
+    margin-bottom: 20px;
+     width: 200px;
+    padding: 10px;
+}
+
+#produkt:hover {
+    background-color: rgb(230, 216, 202) ;
+     box-shadow:0 4px 20px rgb(94, 125, 203);
+     height: 50px;
+     width: 210px;
+}
+
+.animate {
+    width: 400px;
+  height: 300px;
+
+  background: rgb(182,199,240);
+  color: rgb(18, 23, 62);
+  font-size:  17px;;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgb(124, 153, 225); 
+}
+
+#videomodal {
+      display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.7);
+  overflow: auto;
+}
+
+#lukop {
+    box-shadow:0 4px 20px rgb(124, 153, 225);
+    background-color: rgb(253,248,243) ;
+    border: solid  rgb(182,199,240);
+     margin-top: 20px; 
+    margin-bottom: 20px;
+     width: 200px;
+    padding: 10px; 
+}
+
+#lukop:hover {
+     background-color: rgb(230, 216, 202) ;
+     box-shadow:0 4px 20px rgb(94, 125, 203);
+     height: 50px;
+     width: 210px;
+}
+
+.outfit  {
+ width: 400px;
+  height: 300px;
+
+  background: rgb(182,199,240);
+  color: rgb(18, 23, 62);
+  font-size:  17px;;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgb(124, 153, 225);
+}
+
+#uxmodal {
+      display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.7);
+  overflow: auto;
+}
+
+#aaben {
+     box-shadow:0 4px 20px rgb(124, 153, 225);
+    background-color: rgb(253,248,243) ;
+    border: solid  rgb(182,199,240);
+     margin-top: 20px; 
+    margin-bottom: 20px;
+     width: 200px;
+    padding: 10px;  
+}
+
+#aaben:hover {
+     background-color: rgb(230, 216, 202) ;
+     box-shadow:0 4px 20px rgb(94, 125, 203);
+     height: 50px;
+     width: 210px;
+}
+
+
+.illo {
+ width: 400px;
+  height: 300px;
+
+  background: rgb(182,199,240);
+  color: rgb(18, 23, 62);
+  font-size:  17px;;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgb(124, 153, 225);
+}
+
+#ilamodal {
+      display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.7);
+  overflow: auto;
+}
+
+#ila {
+   box-shadow:0 4px 20px rgb(124, 153, 225);
+    background-color: rgb(253,248,243) ;
+    border: solid  rgb(182,199,240);
+     margin-top: 20px; 
+    margin-bottom: 20px;
+     width: 200px;
+    padding: 10px;  
+}
+
+#ila:hover {
+     background-color: rgb(230, 216, 202) ;
+     box-shadow:0 4px 20px rgb(94, 125, 203);
+     height: 50px;
+     width: 210px;
+}
+
+.emoji {
+    width: 400px;
+  height: 300px;
+
+  background: rgb(182,199,240);
+  color: rgb(18, 23, 62);
+  font-size:  17px;;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgb(124, 153, 225);
+}
+
+#emojimodal {
+      display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.7);
+  overflow: auto; 
+}
+
+#emo {
+    box-shadow:0 4px 20px rgb(124, 153, 225);
+    background-color: rgb(253,248,243) ;
+    border: solid  rgb(182,199,240);
+     margin-top: 20px; 
+    margin-bottom: 20px;
+     width: 200px;
+    padding: 10px;   
+}
+
+#emo:hover {
+    background-color: rgb(230, 216, 202) ;
+     box-shadow:0 4px 20px rgb(94, 125, 203);
+     height: 50px;
+     width: 210px; 
+}
+
+
+.web {
+     width: 400px;
+  height: 300px;
+
+  background: rgb(182,199,240);
+  color: rgb(18, 23, 62);
+  font-size:  17px;;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgb(124, 153, 225);
+}
+
+#webmodal {
+     display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.7);
+  overflow: auto; 
+}
+
+#webreklame {
+     box-shadow:0 4px 20px rgb(124, 153, 225);
+    background-color: rgb(253,248,243) ;
+    border: solid  rgb(182,199,240);
+     margin-top: 20px; 
+    margin-bottom: 20px;
+     width: 200px;
+    padding: 10px;   
+}
+
+#webreklame:hover {
+     background-color: rgb(230, 216, 202) ;
+     box-shadow:0 4px 20px rgb(94, 125, 203);
+     height: 50px;
+     width: 210px; 
+}
+
+
+
+.luk {
+  float: right;
+  font-size: 30px;
+  cursor: pointer;
+}
+
+.luk:hover,
+.luk:focus {
+  color: black;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.lukke {
+  float: right;
+  font-size: 30px;
+  cursor: pointer;
+}
+
+.lukke:hover,
+.lukke:focus {
+  color: black;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+
+
+
+.content {
+  
+  background-color: white;
+  margin: 5% auto;
+  padding: 30px;
+  width: 70%;
+  position: relative;
+}
+
+.close {
+  float: right;
+  font-size: 30px;
+  cursor: pointer;
+}
+
+.close:hover,
+.close:focus {
+  color: black;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+
+
+
+
+.content iframe {
+    width: 100%;
+     height: 500px;
+    border: none;
+}
+
+/* TABLET - PROJEKTER */
+@media screen and (max-width: 1024px) {
+
+    main {
+        width: 100%;
+    }
+
+    #projektside {
+        font-size: 30px;
+        text-align: center;
+        padding: 20px;
+    }
+
+    #andenoverskrift {
+        font-size: 18px;
+        text-align: center;
+        padding: 10px;
+    }
+
+    .projekt {
+        display: grid;
+        grid-template-columns: repeat(2, 400px);
+        justify-content: center;
+        gap: 30px;
+        width: 100%;
+        height: auto;
+        margin: 40px auto;
+        padding: 20px 0;
+    }
+
+    .produktbilleder,
+    .animate,
+    .outfit,
+    .illo,
+    .emoji,
+    .web {
+        width: 100%;
+        max-width: 400px;
+        box-sizing: border-box;
+    }
+
+    .content {
+        width: 85%;
+        max-height: 85vh;
+        overflow-y: auto;
+        box-sizing: border-box;
+    }
+
+   
+}
+
+
+/* MOBIL - PROJEKTER */
+@media screen and (max-width: 600px) {
+
+    main {
+        width: 100%;
+    }
+
+    #projektside {
+        font-size: 23px;
+        padding: 20px 10px;
+        text-align: center;
+    }
+
+    #andenoverskrift {
+        font-size: 13px;
+        padding: 10px;
+        text-align: center;
+        line-height: 1.5;
+    }
+
+    .projekt {
+        display: grid;
+        grid-template-columns: 1fr;
+        justify-items: center;
+        gap: 25px;
+        width: 100%;
+        height: auto;
+        margin: 30px 0;
+        padding: 10px;
+        box-sizing: border-box;
+    }
+
+    .produktbilleder,
+    .animate,
+    .outfit,
+    .illo,
+    .emoji,
+    .web {
+        width: 100%;
+        max-width: 350px;
+        height: 280px;
+        box-sizing: border-box;
+    }
+
+    .projekt img {
+        max-width: 90%;
+        height: auto;
+        object-fit: contain;
+    }
+
+    .projekt h3 {
+        font-size: 16px;
+        text-align: center;
+    }
+
+    /* KNAPPER */
+
+    #produkt,
+    #lukop,
+    #aaben,
+    #ila,
+    #emo,
+    #webreklame {
+        width: 180px;
+        height: 40px;
+    }
+
+    /* MODALER */
+
+    #produktmodal,
+    #videomodal,
+    #uxmodal,
+    #ilamodal,
+    #emojimodal,
+    #webmodal {
+        padding: 10px;
+        box-sizing: border-box;
+    }
+
+    .content {
+        width: 100%;
+        max-width: 450px;
+        max-height: 85vh;
+        overflow-y: auto;
+        margin: 10% auto;
+        padding: 20px 12px;
+        box-sizing: border-box;
+    }
+
+    .content img {
+        max-width: 100%;
+        height: auto;
+        object-fit: contain;
+    }
+
+    .content video {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .content iframe {
+        width: 100%;
+        height: 350px;
+    }
+
+    .content p {
+        font-size: 13px;
+        line-height: 1.6;
+    }
+
+}
+
+/* til kontakt side */
+
+#indhold {
+    display: flex;
+    align-items: center;
+    margin-bottom: 30px;
+    width: 1300px;
+}
+
+
+
+#calltoaction{
+    text-align: center;
+    height: fit-content;
+    display: flex;
+   align-items: center;
+   padding: 30px;
+   flex-direction: column;
+}
+
+#kassentilfomular {
+    display: flex;
+ flex-direction: row;
+          gap: 270px;
+  
+
+}
+
+
+
+#telefonvideo {
+   
+  height: auto;
+  display: block;
+    margin-bottom: 20px;
+}
+
+#videoafmig {
+    border-radius: 50%;
+    box-shadow: 0 4px 20px rgb(160, 183, 239);
+}
+
+
+
+#fomular {
+    display: flex;
+    flex-direction: column;
+    width: 550px;
+    margin-bottom: 15px;
+   
+    background-color:rgb(182,199,240);
+    margin-left: 50px;
+    padding-left: 40px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+     border-radius: 2px;
+    box-shadow: 0 4px 20px rgb(160, 183, 239);
+}
+
+button {
+    height: 40px;
+    width: 60px;
+
+}
+
+#contact-form  {
+    width: 350px;
+    margin-bottom: 20px;
+}
+  
+   
+
+.form-row {
+    margin-bottom: 20px;
+}
+
+.form-input {
+    display: block;
+}
+
+#contact-form-name {
+      width: 500px;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ccc; 
+
+  box-sizing: border-box;
+}
+
+#contact-form-email {
+     width: 500px;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ccc; 
+
+  box-sizing: border-box;
+}
+
+#contact-form-message {
+    
+   width: 500px;
+  height: 200px;
+  padding: 12px 20px;
+  margin-top: 10px;
+  box-sizing: border-box;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background-color: #f8f8f8;
+  resize: none;
+   
+}
+
+.form-error {
+    color: red;
+}
+
+/* TABLET - KONTAKT */
+@media screen and (max-width: 1024px) {
+
+    #indhold {
+        width: 100%;
+        justify-content: center;
+    }
+
+    #calltoaction {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    #kassentilfomular {
+        flex-direction: column;
+        align-items: center;
+        gap: 40px;
+        width: 100%;
+    }
+
+    #fomular {
+        width: 80%;
+        max-width: 550px;
+        margin-left: 0;
+        padding: 25px;
+        box-sizing: border-box;
+    }
+
+    #contact-form {
+        width: 100%;
+    }
+
+    #contact-form-name,
+    #contact-form-email,
+    #contact-form-message {
+        width: 100%;
+    }
+
+    #telefonvideo {
+        display: flex;
+        justify-content: center;
+    }
+
+    #videoafmig {
+        width: 300px;
+        max-width: 90%;
+        height: auto;
+    }
+}
+
+
+/* MOBIL - KONTAKT */
+@media screen and (max-width: 600px) {
+
+    #indhold {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+
+    #calltoaction {
+        width: 100%;
+        padding: 20px 10px;
+        box-sizing: border-box;
+    }
+
+    #calltoaction h1 {
+        font-size: 22px;
+    }
+
+    #calltoaction p {
+        font-size: 13px;
+    }
+
+    #kassentilfomular {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+        width: 100%;
+    }
+
+    #fomular {
+        width: 95%;
+        margin-left: 0;
+        padding: 20px 15px;
+        box-sizing: border-box;
+    }
+
+    #contact-form {
+        width: 100%;
+    }
+
+    .form-row {
+        width: 100%;
+    }
+
+    .form-input {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    #contact-form-name,
+    #contact-form-email,
+    #contact-form-message {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    #contact-form-message {
+        height: 150px;
+    }
+
+    button {
+        width: 100%;
+        height: 40px;
+    }
+
+    #telefonvideo {
+        display: flex;
+        justify-content: center;
+        width: 100%;
+    }
+
+    #videoafmig {
+        width: 250px;
+        max-width: 85%;
+        height: auto;
+    }
+
+    footer {
+        width: 100%;
+    }
+}
+
+/* til fotter */
+
+footer {
+      background-color: rgb(253,248,243);
+     height: 100px;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     flex-direction: column;
+     width: 100%;
+  
+     margin: 0 auto;
+
+}
+
+
+
+
+#img3 {
+    width: 40px;
+    height: 40px;
+    transition: 250ms ease;
+    
+    }
+
+#img3:hover {
+    transform: scale(1.1);
+}
+
+#img4 {
+    width: 40px;
+    height: 40px;
+    transition: 250ms ease;
+     
+    
+    }
+
+#img4:hover {
+    transform: scale(1.1);
+}
+
+.media {
+   padding: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.stack {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.stack img {
+    height: 50px;
+    width: 50px;
+    display: block;
+}
+
+/* TABLET - FOOTER */
+@media screen and (max-width: 1024px) {
+
+    footer {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 20px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .stack {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    #navn {
+        text-align: center;
+        font-size: 13px;
+    }
+}
+
+
+/* MOBIL - FOOTER */
+@media screen and (max-width: 600px) {
+
+    footer {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 20px 10px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .media {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+
+    .stack {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+    }
+
+    #img3,
+    #img4 {
+        width: 30px;
+        height: 30px;
+        object-fit: contain;
+    }
+
+    #navn {
+        font-size: 11px;
+        text-align: center;
+    }
+}
+
+
+
+
+ 

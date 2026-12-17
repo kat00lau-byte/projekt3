@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Eksamen1</title>
+    <link rel="stylesheet" href="hjemmeside.css">
+</head>
+
+<body>
+    <header>
+        <img src="Untitled-1.png" id="img2" alt="mig">
+        <nav>
+            <ul>
+                <li><a href="index.html" class="menu">Hjem</a></li>
+                <li><a href="ommig.html" class="menu">Om mig</a></li>
+                <li><a href="projekter.html" class="menu">Projekter</a></li>
+                <li><a href="kontakt.html" class="menu">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div id="calltoaction">
+            <h1>Er du klar til et sammenarbejde?</h1>
+            <br>
+            <p> Skal vi skkabe noget sammen, så kan i kontakte mig her under.</p>
+            <br>
+            <p>-jeg svare så hurtigt som multigt</p>
+        </div>
+        <div id="indhold">
+            <div id="kassentilfomular">
+                <div id="fomular">
+                    <form id="contact-form" method="POST" action="sendmail.php">
+                        <div class="form-row form-error" style="display:none;"></div>
+                        <div class="form-row">
+                            <label for="contact-form-name">Navn:</label>
+                            <input id="contact-form-name" class="form-input" type="text" name="name" required>
+                        </div>
+                        <div class="form-row">
+                            <label for="contact-form-email">Email:</label>
+                            <input id="contact-form-email" class="form-input" type="email" name="email" required>
+                        </div>
+                        <div class="form-row">
+                            <label for="contact-form-message">Besked:</label>
+                            <textarea id="contact-form-message" class="form-input" rows="4" name="message" required></textarea>
+                        </div>
+                        <button type="submit">Send</button>
+                    </form>
+                    <div>
+                        <h2>Kontakt mig</h2>
+                        <br>
+                        <p>tlf: 22 58 07 51</p>
+                        <br>
+                        <p>Email: kat00.lau@gmail.com</p>
+                    </div>
+                </div>
+                <div id="teleforvideo">
+                    <video autoplay loop muted playsinline width="370" id="videoafmig">
+                        <source src="DSC_0047_2.mp4" type="video/mp4">
+                    </video>
+                </div>
+            </div>
+        </div>
+    </main>
+        <footer>
+            <div class="media">
+                <div class="stack">
+                    <img src="LI-In-Bug.png" id="img3" alt="linkin">
+                    <img src="Instagram_Glyph_Gradient.png" id="img4" alt="ig">
+                </div>
+            </div>
+            <div id="navn">
+                copyright © 2026 Sara Lauridsen
+            </div>
+        </footer>
+</body>
+
+</html>
